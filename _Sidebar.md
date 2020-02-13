@@ -1,2 +1,2 @@
-Home
-[Overview](overview)
+* [Home](home)
+* [Overview](overview)
